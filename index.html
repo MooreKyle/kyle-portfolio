@@ -1,27 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kyle Moore | Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #f5f7fb;
+      background:
+        linear-gradient(rgba(8, 12, 20, 0.72), rgba(8, 12, 20, 0.82)),
+        url("laptop-bg.jpg") center center / cover no-repeat fixed;
+      min-height: 100vh;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 900px;
+      background: rgba(10, 14, 22, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      margin: 0 0 20px 0;
+      font-size: 3rem;
+      line-height: 1.1;
+      color: #ffffff;
+    }
+
+    p {
+      margin: 0 0 18px 0;
+      font-size: 1.08rem;
+      line-height: 1.75;
+      color: #e7edf7;
+    }
+
+    .deploy-date {
+      margin-top: 24px;
+      font-size: 0.95rem;
+      color: #b9c4d6;
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        padding: 26px 20px;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Hi, I'm Kyle.</h1>
+  <main class="page">
+    <section class="card">
+      <h1>Hi, I'm Kyle.</h1>
 
-  <p>
-    I’ve always been drawn to understanding how things work, whether it’s software, systems, or technology as a whole.
-    I don’t just like using things, I like figuring them out, breaking them down, and understanding what’s actually going on underneath.
-  </p>
+      <p>
+        I’ve always been drawn to understanding how things work, whether it’s software, systems, or technology as a whole.
+        I don’t just like using things, I like figuring them out, breaking them down, and understanding what’s actually going on underneath.
+      </p>
 
-  <p>
-    That curiosity is what drives me to keep learning, building, and improving over time.
-    I tend to approach problems by stepping back, thinking through them carefully, and then working toward solutions that make sense.
-  </p>
+      <p>
+        That curiosity is what drives me to keep learning, building, and improving over time.
+        I tend to approach problems by stepping back, thinking through them carefully, and then working toward solutions that make sense.
+      </p>
 
-  <p>
-    This site is a place for me to share what I’ve worked on, what I’m learning, and how I think about technology.
-  </p>
+      <p>
+        This site is a place for me to share what I’ve worked on, what I’m learning, and how I think about technology.
+      </p>
 
-  <p>First deployed March 17, 2026.</p>
+      <p class="deploy-date">First deployed March 17, 2026.</p>
+    </section>
+  </main>
 </body>
 </html>
