@@ -38,10 +38,17 @@
     }
 
     h1 {
-      margin: 0 0 20px 0;
+      margin: 0 0 14px 0;
       font-size: 3rem;
       line-height: 1.1;
       color: #ffffff;
+    }
+	
+	.subtitle {
+      margin: 0 0 24px 0;
+      font-size: 1.08rem;
+      line-height: 1.6;
+      color: #b9c4d6;
     }
 
     p {
@@ -49,6 +56,38 @@
       font-size: 1.08rem;
       line-height: 1.75;
       color: #e7edf7;
+    }
+	
+	.links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+	
+	.button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.18s ease;
+    }
+	
+	.button-primary {
+      background: #ffffff;
+      color: #111827;
+    }
+	
+	.button-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+	
+	.button:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
     }
 
     .deploy-date {
@@ -76,6 +115,10 @@
   <main class="page">
     <section class="card">
       <h1>Hi, I'm Kyle.</h1>
+	  
+	  <p class="subtitle">
+        Computer Science graduate, builder, and documenter, with interests in software engineering, cybersecurity, AI, and IT.
+      </p>
 
       <p>
         I’ve always been drawn to understanding how things work, whether it’s software, systems, or technology as a whole.
@@ -90,6 +133,11 @@
       <p>
         This site is a place for me to share what I’ve worked on, what I’m learning, and how I think about technology.
       </p>
+	  
+	  <div class="links">
+        <a class="button button-primary" href="https://github.com/MooreKyle" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="button button-secondary" href="https://www.linkedin.com/in/moore-kyle-l/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
 
       <p class="deploy-date">First deployed March 17, 2026.</p>
     </section>
